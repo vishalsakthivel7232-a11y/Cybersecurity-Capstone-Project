@@ -1,0 +1,38 @@
+[
+  {
+    "time": "2026-12-29 09:02:11",
+    "user": "a.lee",
+    "event": "LOGIN_SUCCESS",
+    "details": "Successful sign-in from approved office network"
+  },
+  {
+    "time": "2026-12-29 09:11:08",
+    "user": "j.smith",
+    "event": "LOGIN_FAILED",
+    "details": "Incorrect password; attempt 1"
+  },
+  {
+    "time": "2026-12-29 09:11:42",
+    "user": "j.smith",
+    "event": "LOGIN_FAILED",
+    "details": "Incorrect password; attempt 2"
+  },
+  {
+    "time": "2026-12-29 09:12:19",
+    "user": "j.smith",
+    "event": "LOGIN_FAILED",
+    "details": "Incorrect password; attempt 3"
+  },
+  {
+    "time": "2026-12-29 09:18:51",
+    "user": "unknown",
+    "event": "LOGIN_FAILED",
+    "details": "Sign-in rejected for unknown account"
+  },
+  {
+    "time": "2026-12-29 09:26:40",
+    "user": "admin-demo",
+    "event": "PRIVILEGED_ACTION",
+    "details": "Administrative settings page accessed"
+  }
+]
